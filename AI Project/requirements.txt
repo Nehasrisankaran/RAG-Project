@@ -1,0 +1,16 @@
+fastapi
+uvicorn[standard]
+langchain
+langchain-community
+langchain-groq
+langchain-text-splitters
+pypdf
+faiss-cpu
+sentence-transformers
+python-docx
+openpyxl
+unstructured
+streamlit
+requests
+python-multipart
+msoffcrypto-tool
